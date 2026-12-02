@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy Anniversary, Love!</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;0,700;1,400&family=Great+Vibes&family=Patrick+Hand&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- Floating Ambient Petals & Sparkles Container -->
+    <div id="ambient-particles" aria-hidden="true"></div>
+
+    <!-- ==================== VIEW 1: ENVELOPE LANDING (HOME) ==================== -->
+    <section id="view-envelope" class="view active">
+        <h1 class="script-title anim-text-glow">Happy Anniversary, Baby !</h1>
+
+        <div class="envelope-stage">
+            <div class="envelope-wrapper tilt-3d" onclick="openEnvelopeAndGo('view-gifts')" title="Tap to open">
+                <div class="envelope" id="main-envelope">
+                    <div class="envelope-flap"></div>
+                    <div class="envelope-pocket"></div>
+                    <!-- Gold Wax Seal with Leaf -->
+                    <div class="wax-seal">
+                        <svg viewBox="0 0 100 100" class="leaf-svg">
+                            <path d="M50 82 C48 60, 52 40, 50 18" stroke="#9e7a28" stroke-width="3" fill="none"
+                                stroke-linecap="round" />
+                            <path d="M50 70 C35 65, 30 55, 35 48 C42 52, 48 62, 50 70 Z" fill="#b58d35" />
+                            <path d="M50 62 C65 57, 70 47, 65 40 C58 44, 52 54, 50 62 Z" fill="#b58d35" />
+                            <path d="M50 50 C34 45, 29 35, 34 28 C41 32, 47 42, 50 50 Z" fill="#b58d35" />
+                            <path d="M50 42 C66 37, 71 27, 66 20 C59 24, 53 34, 50 42 Z" fill="#b58d35" />
+                            <path d="M50 30 C42 22, 43 14, 50 12 C57 14, 58 22, 50 30 Z" fill="#b58d35" />
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <p class="tap-hint anim-pulse">tap the envelope for the surprise...</p>
+    </section>
+
+    <!-- ==================== VIEW 2: GIFTS FOR YOU MENU ==================== -->
+    <section id="view-gifts" class="view">
+        <h1 class="handwritten-title anim-drop">Gifts for you</h1>
+
+        <div class="gifts-grid">
+            <!-- Gift 1: Message -->
+            <div class="gift-item tilt-3d stagger-1" onclick="showView('view-message')">
+                <div class="gift-icon-box tilt-left">
+                    <svg viewBox="0 0 160 120" class="gift-svg">
+                        <rect x="10" y="15" width="140" height="90" rx="8" fill="#fff0f5" stroke="#e5b3c4"
+                            stroke-width="2" />
+                        <path d="M10 15 L80 68 L150 15" fill="#ffe1ec" stroke="#dba2b6" stroke-width="2" />
+                        <path d="M10 105 L62 58 M150 105 L98 58" stroke="#e5b3c4" stroke-width="2" />
+                        <circle cx="80" cy="65" r="14" fill="#d94f7a" />
+                        <circle cx="80" cy="65" r="10" fill="none" stroke="#b3345c" stroke-width="1.5" />
+                    </svg>
+                </div>
+                <span class="gift-label">Message</span>
+            </div>
+
+            <!-- Gift 2: Memories -->
+            <div class="gift-item tilt-3d stagger-2" onclick="showView('view-memories')">
+                <div class="gift-icon-box">
+                    <svg viewBox="0 0 160 160" class="gift-svg">
+                        <circle cx="52" cy="36" r="16" fill="#a66838" />
+                        <circle cx="52" cy="36" r="9" fill="#f7a8c4" />
+                        <circle cx="108" cy="36" r="16" fill="#a66838" />
+                        <circle cx="108" cy="36" r="9" fill="#f7a8c4" />
+                        <ellipse cx="80" cy="52" rx="34" ry="28" fill="#b87743" />
+                        <ellipse cx="80" cy="58" rx="14" ry="10" fill="#f5d5e0" />
+                        <circle cx="80" cy="54" r="4" fill="#4a2534" />
+                        <circle cx="67" cy="46" r="3.5" fill="#2b121b" />
+                        <circle cx="93" cy="46" r="3.5" fill="#2b121b" />
+                        <ellipse cx="80" cy="105" rx="36" ry="38" fill="#b87743" />
+                        <path
+                            d="M80 126 C55 108, 48 85, 65 76 C73 72, 80 80, 80 80 C80 80, 87 72, 95 76 C112 85, 105 108, 80 126 Z"
+                            fill="#ff7aa8" />
+                        <ellipse cx="46" cy="96" rx="12" ry="16" fill="#a66838" />
+                        <ellipse cx="114" cy="96" rx="12" ry="16" fill="#a66838" />
+                        <circle cx="56" cy="136" r="15" fill="#a66838" />
+                        <circle cx="56" cy="136" r="8" fill="#f7a8c4" />
+                        <circle cx="104" cy="136" r="15" fill="#a66838" />
+                        <circle cx="104" cy="136" r="8" fill="#f7a8c4" />
+                    </svg>
+                </div>
+                <span class="gift-label">Memories</span>
+            </div>
+
+            <!-- Gift 3: Flowers (Pink Tulips Bouquet) -->
+            <div class="gift-item tilt-3d stagger-3" onclick="showView('view-flowers')">
+                <div class="gift-icon-box">
+                    <svg viewBox="0 0 160 160" class="gift-svg">
+                        <path
+                            d="M80 146 L52 68 M80 146 L72 52 M80 146 L94 50 M80 146 L112 66 M80 146 L64 82 M80 146 L98 82"
+                            stroke="#3c8d49" stroke-width="4" stroke-linecap="round" />
+                        <path d="M55 112 Q32 95 38 72 Q52 88 55 112 Z" fill="#4da85b" />
+                        <path d="M105 112 Q128 95 122 72 Q108 88 105 112 Z" fill="#4da85b" />
+                        <path d="M38 56 C38 36, 66 36, 66 56 C66 74, 38 74, 38 56 Z" fill="#ff9ebb" />
+                        <path d="M38 52 L46 62 L52 48 L58 62 L66 52" fill="none" stroke="#ff7aa8" stroke-width="2.5" />
+                        <path d="M68 40 C68 18, 98 18, 98 40 C98 60, 68 60, 68 40 Z" fill="#ff7aa8" />
+                        <path d="M68 36 L76 48 L83 32 L90 48 L98 36" fill="none" stroke="#f05a90" stroke-width="2.5" />
+                        <path d="M98 54 C98 34, 126 34, 126 54 C126 72, 98 72, 98 54 Z" fill="#ffb3c9" />
+                        <path d="M98 50 L106 60 L112 46 L118 60 L126 50" fill="none" stroke="#ff8cb0"
+                            stroke-width="2.5" />
+                        <path d="M52 78 C52 60, 76 60, 76 78 C76 94, 52 94, 52 78 Z" fill="#f26b9c" />
+                        <path d="M86 78 C86 60, 110 60, 110 78 C110 94, 86 94, 86 78 Z" fill="#ff8fb8" />
+                    </svg>
+                </div>
+                <span class="gift-label">Flowers</span>
+            </div>
+        </div>
+
+        <!-- Back Button to Home (Envelope) -->
+        <button class="nav-btn back-btn" onclick="showView('view-envelope')">← Back</button>
+    </section>
+
+    <!-- ==================== VIEW 3: MESSAGE PAGE ==================== -->
+    <section id="view-message" class="view">
+        <div class="polaroid-stage">
+            <!-- Left Heart Balloons Decoration -->
+            <svg class="balloon-deco left-balloons" viewBox="0 0 120 220">
+                <path d="M40 90 C10 65, 5 35, 25 25 C35 20, 40 30, 40 30 C40 30, 45 20, 55 25 C75 35, 70 65, 40 90 Z"
+                    fill="#e05c88" />
+                <path
+                    d="M75 115 C45 90, 40 60, 60 50 C70 45, 75 55, 75 55 C75 55, 80 45, 90 50 C110 60, 105 90, 75 115 Z"
+                    fill="#ffa3be" />
+                <path d="M40 90 Q35 150 55 205 M75 115 Q70 165 55 205" stroke="#ffd6e5" stroke-width="1.5"
+                    fill="none" />
+            </svg>
+
+            <!-- Two Polaroid Pictures (Palitan ang src ng sarili nyong pictures) -->
+            <div class="polaroid polaroid-1 tilt-3d">
+                <img src="page 1.jpg" alt="Couple Photo 1">
+            </div>
+            <div class="polaroid polaroid-2 tilt-3d">
+                <img src="page 2.jpg     " alt="Couple Photo 2">
+            </div>
+
+            <!-- Right Heart Balloons Decoration -->
+            <svg class="balloon-deco right-balloons" viewBox="0 0 140 230">
+                <path d="M55 85 C20 55, 15 20, 38 10 C48 5, 55 16, 55 16 C55 16, 62 5, 72 10 C95 20, 90 55, 55 85 Z"
+                    fill="#ffa3be" />
+                <path
+                    d="M98 115 C68 90, 63 60, 83 50 C93 45, 98 55, 98 55 C98 55, 103 45, 113 50 C133 60, 128 90, 98 115 Z"
+                    fill="#ed6b96" />
+                <path d="M55 85 Q65 140 45 195 M98 115 Q105 165 85 210" stroke="#ffd6e5" stroke-width="1.5"
+                    fill="none" />
+            </svg>
+        </div>
+
+        <div class="message-content">
+            <h2 class="message-heading anim-text-reveal">Happy Anniversary, my baby. 🤍</h2>
+            <p class="sweet-paragraph anim-text-reveal-delay">
+                Hi baby ko! Hindi ko alam saan magsisimula pero gusto ko lang sabihin sayo kung gaano kita kamahal at
+                kung gaano kita ka miss ngayon. Kahit mag ka layo na tayo, parang ang dami na nating pinagsamahan i mean
+                madami na talaga haha, and honestly hanggang ngayon hindi pa rin ako makapaniwala na nakilala ko yung
+                tulad mo. Sobrang swerte ko sayo.
+
+                Alam mo ba, nag notes ako nung nakaraan first week of nov baby nung wala ka at busy ka non haha, hindi
+                ko na naituloy, nakalimutan ko haha kanina ko lang ulit nakita nakita ko may lsm ako sa notes haha
+                mababasa mo din here yun, pinag sama ko dito haha. wala lang gusto ko lang ibuhos na lahat dito yung
+                nararamdaman ko.
+
+                Miss na miss na kita, baby. Hindi ko alam, pero laging ang lungkot ko kapag wala ka o kapag tapos na
+                yung call natin. Dati okay lang e, ngayon hindi na haha hinahanap hanap na ng
+                presensya ko yung presensya mo. Miss ko na yung mga araw na magkasama pa tayo, yung mga gala natin, mga
+                staycation, tapos yung mga yakap, halik, at haplos mo hehe. And baby alam mo kahit minsan nagiging
+                dragon ka, nagtatampo, o nagseselos, wala sa akin yun. Kahit ano pang mood ipakita mo, mahal na mahal pa
+                rin kita nang sobra.
+
+                Ngayon lang ako naging ganito sa isang tao e as in. Sobrang napalapit ka na sa akin, hindi ko na kaya
+                mawala
+                ka. lagi mo pinapakita kung gaano ka ka sweet, ka thoughtful, at ka pretty, hindi lang sa labas kundi
+                lalo na sa
+                ugali mo. Naalala ko nung nakita ko yung mga cute na edits mo sa atin, naluluha talaga ako sa saya. Ang
+                sarap pala sa feeling na may nagmamahal sa akin nang ganyan. Sobrang na appreciate kita, mahal ko, sa
+                lahat ng binibigay at effort mo. Balang araw mababawian din kita hehe.
+
+                Kaya habang nasa malayo ka ngayon, mag iingat ka palagi dyan ha, lalo na kapag gumagala kayo. Gawin mo
+                lang lahat ng need mo gawin, mag enjoy ka dyan, magpahinga, at wag ka ma stress kung wala ka pang work
+                sa ngayon. Alam ko makakahanap ka rin ng magandang work dyan, wait mo lang.
+
+                Dyan ka lang ha? Hintayin mo lang din akong maka graduate, baby. Tatapusin ko lang tong pag aaral ko
+                dito tapos susunod ako sayo kahit saan ka man. Gagawin ko lahat para mapalapit ulit sayo. Tayo naman sa
+                susunod, at aasawahin pa kita, mamumuhay tayo nang magkasama.
+
+                Wag ka mag alala sakin dito, behave lang tong baby mo palagi. Malaki tiwala ko sayo, mahal, sana mag
+                tiwala ka rin sa akin hanggang dulo at hindi masira yun haha. Aalagaan at iingatan ko lahat ng meron
+                tayo para hindi na masira to, kasi ikaw na talaga end game ko at gusto kong makasama.
+
+                Ikaw lang mamahalin ko araw araw, oras oras, at hindi ako mag sasawa iparamdam sayo kung gaano ka ka
+                deserving mahalin. Sana ganoon ka rin sa akin. Kapit lang tayo, baby. Mabilis lang din yan, soon mag
+                mmeet na ulit tayo.
+
+                Mahal na mahal na mahal kita, mahal kong asawa! Muah! </p>
+        </div>
+
+        <button class="nav-btn back-btn" onclick="showView('view-gifts')">← Back</button>
+    </section>
+
+    <!-- ==================== VIEW 4: MEMORIES & COLLAGE PAGE ==================== -->
+    <section id="view-memories" class="view">
+        <h1 class="handwritten-title memories-top-title anim-drop">Memories Made With You</h1>
+
+        <!-- Top Scrapbook Paper Card with Photo Strip -->
+        <div class="scrapbook-card tilt-3d-subtle">
+            <!-- 4-Photo Pink Photobooth Strip on Left -->
+            <div class="photostrip">
+                <img src="pb1.png" alt="Memory 1">
+                <img src="pb2.png" alt="Memory 2">
+                <img src="pb3.png" alt="Memory 3">
+                <img src="pb4.png" alt="Memory 4">
+            </div>
+
+            <!-- Pink Tulip Sticker Top Right -->
+            <svg class="flower-sticker top-right-flower" viewBox="0 0 110 110">
+                <path d="M55 98 L55 58" stroke="#3c8d49" stroke-width="5" stroke-linecap="round" />
+                <path d="M55 82 Q36 72 38 56 Q50 66 55 82 Z" fill="#4da85b" />
+                <path d="M55 82 Q74 72 72 56 Q60 66 55 82 Z" fill="#4da85b" />
+                <path d="M32 42 C32 18, 78 18, 78 42 C78 62, 32 62, 32 42 Z" fill="#ff7aa8" />
+                <path d="M32 36 L44 50 L55 30 L66 50 L78 36" fill="none" stroke="#ff9ebb" stroke-width="3.5"
+                    stroke-linejoin="round" />
+            </svg>
+
+            <!-- Sweet Memories Description -->
+            <div class="scrapbook-text anim-text-reveal">
+                <p>
+                    Every photo here tells a story a moment filled with laughter, love, and memories that I'll always
+                    cherish. Looking back at these reminds me of how many beautiful moments we've shared together and
+                    how much joy you've brought into my life.
+                </p>
+                <p>
+                    From the simplest days to the most unforgettable adventures, every memory is special because it was
+                    spent with you. Thank you for being part of my journey and for creating countless moments that I
+                    will treasure forever. These photos are little pieces of our story, and I can't wait to make even
+                    more memories with you in the years to come. 🤍
+                </p>
+            </div>
+        </div>
+
+        <!-- Scroll Down Section: Scattered Photos with Background Photo & Curved Dashed Line -->
+        <div class="scattered-section">
+            <div class="scattered-bg-overlay"></div>
+
+            <!-- Curved White Dashed Path -->
+            <svg class="dashed-trail" viewBox="0 0 1000 500" preserveAspectRatio="none">
+                <path d="M 190 310 C 180 180, 380 180, 340 320 C 310 430, 460 440, 490 340 C 510 260, 460 220, 440 160"
+                    stroke="rgba(255,255,255,0.88)" stroke-width="3.5" stroke-dasharray="10,10" fill="none"
+                    stroke-linecap="round" />
+            </svg>
+
+            <!-- 5 Scattered Framed Photos -->
+            <div class="scatter-card sc-1"><img src="sp9.jpg" alt="Scatter 1"></div>
+            <div class="scatter-card sc-2"><img src="sp2.png" alt="Scatter 2"></div>
+            <div class="scatter-card sc-3"><img src="sp3.jpg" alt="Scatter 3"></div>
+            <div class="scatter-card sc-4"><img src="SP7.jpg" alt="Scatter 4"></div>
+            <div class="scatter-card sc-5"><img src="SP6.jpg" alt="Scatter 5"></div>
+        </div>
+
+        <button class="nav-btn back-btn" onclick="showView('view-gifts')">← Back</button>
+    </section>
+
+    <!-- ==================== VIEW 5: TULIPS & SPINNING CD PAGE ==================== -->
+    <section id="view-flowers" class="view">
+        <div class="flowers-card-wrapper tilt-3d-subtle">
+            <!-- Pink Gingham Pattern Border -->
+            <div class="gingham-border"></div>
+
+            <!-- White Note Card -->
+            <div class="flowers-note-card anim-text-reveal">
+                <p>
+                    If I could, I would hand these tulips to you in person and watch your beautiful smile light up the
+                    room. Since I can't always be there, please accept these virtual tulips as a small reminder of how
+                    much you mean to me.
+                </p>
+                <p>
+                    Each tulip represents my love, appreciation, and gratitude for having you in my life. Thank you for
+                    bringing so much happiness, warmth, and color into my world. Just like tulips bloom and grow, my
+                    love for you continues to blossom with every passing day.
+                </p>
+                <p>
+                    These may only be virtual tulips, but the love behind them is real, endless, and all yours. 🌷🤍
+                </p>
+            </div>
+
+            <!-- Pink Tulips Bouquet on Bottom Left -->
+            <svg class="bouquet-illustration" viewBox="0 0 220 260">
+                <path
+                    d="M110 245 L62 95 M110 245 L88 78 M110 245 L114 72 M110 245 L142 86 M110 245 L162 112 M110 245 L52 128"
+                    stroke="#479452" stroke-width="5" stroke-linecap="round" />
+                <path d="M88 195 Q110 205 132 195" stroke="#ff8fb8" stroke-width="7" fill="none"
+                    stroke-linecap="round" />
+                <path d="M64 155 Q30 132 38 98 Q56 122 64 155 Z" fill="#5cb868" />
+                <path d="M156 155 Q190 132 182 98 Q164 122 156 155 Z" fill="#5cb868" />
+                <path d="M40 82 C40 56, 76 56, 76 82 C76 106, 40 106, 40 82 Z" fill="#ffb3c9" />
+                <path d="M40 76 L50 90 L58 70 L66 90 L76 76" fill="none" stroke="#ff8cb0" stroke-width="2.5" />
+                <path d="M92 58 C92 30, 134 30, 134 58 C134 84, 92 84, 92 58 Z" fill="#ff7aa8" />
+                <path d="M92 52 L103 68 L113 46 L123 68 L134 52" fill="none" stroke="#f05a90" stroke-width="3" />
+                <path d="M140 84 C140 58, 176 58, 176 84 C176 108, 140 108, 140 84 Z" fill="#ff9ebb" />
+                <path d="M140 78 L150 92 L158 72 L166 92 L176 78" fill="none" stroke="#ff7aa8" stroke-width="2.5" />
+                <path d="M68 104 C68 82, 100 82, 100 104 C100 124, 68 124, 68 104 Z" fill="#f582ae" />
+                <path d="M120 106 C120 84, 152 84, 152 106 C152 126, 120 126, 120 106 Z" fill="#ffa8c5" />
+            </svg>
+
+            <!-- Spinning Vinyl Record ("Click Here") on Bottom Right -->
+            <div class="vinyl-container" onclick="showView('view-song')" title="Click to play our song">
+                <div class="vinyl-disc">
+                    <div class="vinyl-grooves"></div>
+                    <svg class="vinyl-text-arc" viewBox="0 0 160 160">
+                        <defs>
+                            <path id="curve" d="M 30,80 A 50,50 0 1,1 130,80" />
+                        </defs>
+                        <text width="160" fill="#ffffff" font-family="'Patrick Hand', cursive" font-size="21"
+                            letter-spacing="1">
+                            <textPath href="#curve" startOffset="50%" text-anchor="middle">Click Here</textPath>
+                        </text>
+                    </svg>
+                    <div class="vinyl-center-label">
+                        <div class="vinyl-hole"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <button class="nav-btn back-btn" onclick="showView('view-gifts')">← Back</button>
+    </section>
+
+    <!-- ==================== VIEW 6: SONG FOR YOU (YOUTUBE) ==================== -->
+    <section id="view-song" class="view">
+        <h1 class="handwritten-title anim-drop">Song for you</h1>
+
+        <div class="song-stage">
+            <!-- Stitched Stars Top Left -->
+            <svg class="stitched-stars" viewBox="0 0 110 150">
+                <polygon points="55,10 68,38 98,42 76,63 81,92 55,78 29,92 34,63 12,42 42,38" fill="#ff7aa8"
+                    stroke="#fff0f6" stroke-width="2" stroke-dasharray="4,3" />
+                <polygon points="35,95 43,112 62,115 48,128 51,146 35,137 19,146 22,128 8,115 27,112" fill="#ff9ebb"
+                    stroke="#fff0f6" stroke-width="1.5" stroke-dasharray="3,3" />
+            </svg>
+
+            <!-- Pink Tulips Bottom Left -->
+            <svg class="song-flowers" viewBox="0 0 130 130">
+                <path d="M48 118 L48 66" stroke="#479452" stroke-width="4" stroke-linecap="round" />
+                <path d="M88 118 L88 78" stroke="#479452" stroke-width="3.5" stroke-linecap="round" />
+                <path d="M30 52 C30 30, 66 30, 66 52 C66 70, 30 70, 30 52 Z" fill="#ff7aa8" />
+                <path d="M72 66 C72 48, 104 48, 104 66 C104 82, 72 82, 72 66 Z" fill="#ffb3c9" />
+            </svg>
+
+            <!-- YouTube Video Box (Palitan ang VIDEO_ID ng kanta ninyo) -->
+            <div class="youtube-frame-box tilt-3d-subtle">
+                <iframe width="560" height="315"
+                    src="https://www.youtube.com/embed/1rRXHfS3eLk?si=hRXNTgQ3M-lu_lM-&amp;start=2"
+                    title="YouTube video player" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+
+            <!-- Postage Stamp Couple Pics + Pink Gingham Bow on Right -->
+            <div class="stamp-collage">
+                <svg class="gingham-bow" viewBox="0 0 120 100">
+                    <path d="M60 45 L20 15 L10 45 L50 55 Z" fill="#ff6b9d" stroke="#fff" stroke-width="2"
+                        stroke-dasharray="4,2" />
+                    <path d="M60 45 L100 15 L110 45 L70 55 Z" fill="#ff6b9d" stroke="#fff" stroke-width="2"
+                        stroke-dasharray="4,2" />
+                    <path d="M55 50 L30 90 L48 94 L60 58 Z" fill="#e65385" />
+                    <path d="M65 50 L90 90 L72 94 L60 58 Z" fill="#e65385" />
+                    <circle cx="60" cy="48" r="10" fill="#ff8fb8" />
+                </svg>
+
+                <div class="stamp-card stamp-top tilt-3d">
+                    <img src="nl1.png"
+                        alt="Stamp 1">
+                </div>
+                <div class="stamp-card stamp-bottom tilt-3d">
+                    <img src="nl2.png"
+                        alt="Stamp 2">
+                </div>
+            </div>
+        </div>
+
+        <div class="song-nav-row">
+            <button class="nav-btn back-btn" onclick="showView('view-flowers')">← Back</button>
+            <button class="next-underline-btn" onclick="showView('view-finale')">Next →</button>
+        </div>
+    </section>
+
+    <!-- ==================== VIEW 7: HAPPY ANNIVERSARY FINALE ==================== -->
+    <section id="view-finale" class="view finale-view">
+        <div class="finale-background"></div>
+        <div class="finale-warm-tint"></div>
+
+        <div class="finale-text-box">
+            <h1 class="finale-main-title anim-finale-title">HAPPY 2ND ANNIVERSARY</h1>
+            <p class="finale-sub-script anim-finale-sub">love of my life</p>
+        </div>
+
+        <button class="nav-btn finale-replay-btn" onclick="showView('view-envelope')">↻ Back to Envelope</button>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
